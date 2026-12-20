@@ -161,7 +161,7 @@ body::before {
   height: 60vh;
   min-height: 570px;
   max-height: 1000px;
-  padding-top: 160px;
+  padding-top: 80px;
 }
 
 #about-me {
